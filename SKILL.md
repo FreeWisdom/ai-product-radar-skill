@@ -26,7 +26,7 @@ Do not include generic "top 10 news", separate product launch tables, long trend
 ## Source Rules
 
 - Browse or otherwise verify current sources for every time-sensitive claim.
-- If the user says "today", use the timezone they specify. If none is specified for this workflow, default to Asia/Tokyo and state the exact date.
+- If the user says "today", use the timezone they specify. If none is specified for this workflow, default to Beijing time, Asia/Shanghai, and state the exact date.
 - Prefer original X posts and original GitHub repositories over reposts, screenshots, and secondhand commentary.
 - Do not like, repost, comment, follow, DM, or bypass platform restrictions.
 - If X blocks search or login is required, use public profile pages, direct post URLs, search-engine snippets, or alternative public pages, and label limitations clearly.
