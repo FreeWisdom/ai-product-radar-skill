@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI Product Radar"
+  short_description: "Daily X and GitHub AI opportunity radar"
+  default_prompt: "Use $ai-product-radar to produce a concise daily AI product and open-source opportunity radar."
+policy:
+  allow_implicit_invocation: true
